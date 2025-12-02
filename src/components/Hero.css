@@ -1,0 +1,23 @@
+.hero-container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.hero-container h1 {
+  font-size: 56px;
+  margin-bottom: 10px;
+  color: rgb(107, 107, 255);
+  font-weight: bolder;
+}
+
+.subtitle {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.tech-icons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  font-size: 55px;
+}
